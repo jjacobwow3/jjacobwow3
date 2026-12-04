@@ -4,7 +4,7 @@ I'm a 4th year student at Queen's University👑 with focus on full-stack and ga
 I'm a passionate learner who's always willing to learn and work across different technologies and domains🤓. <br />
 Currently working on my trading card collection tracker🗃️ and learning cybersecurity on the side🔒. <br /> 
 <br />
-Check out my portfolio: https://claude.ai/artifact/2dJygtXcEUCPUvPE8ntDWs
+Check out my portfolio: https://jjacobwow3.github.io/portfolio/
 
 ## Tech Stack
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
